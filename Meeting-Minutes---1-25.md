@@ -1,6 +1,6 @@
 Set up 
 * [Zenhub](https://www.zenhub.io/)
-* Set up dev environment from README
+* dev environment from README
 
 Discuss LMC course workload with Professor
 
